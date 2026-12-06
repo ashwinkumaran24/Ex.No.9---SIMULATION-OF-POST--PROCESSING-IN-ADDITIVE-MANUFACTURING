@@ -91,8 +91,6 @@ To simulate the post processing of 3D printed parts via Support Removal, UV Curi
 - Step 4: The part undergoes heat treatment inside the oven.
 - Steps 5 & 6: The final product is removed after completing the heat treatment process.
 
-## OUTPUT:
-
 ### Name:
 Ashwin Kumaran P
 
