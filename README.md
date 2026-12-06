@@ -1,54 +1,67 @@
-# Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+# Ex. No. - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-## AIM: 
-### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
+## DATE:06.12.2026
+
+## AIM:
+
+To simulate the post processing of 3D printed parts via Support Removal, UV Curing & Heat Treatment.
 
 ## REQUIREMENTS:
-### System - Windows 7 or higher, 1 GB RAM.
+
+- System - Windows 7 or higher
+- RAM - 1 GB
 
 ## PROCEDURE:
 
-## Procedure for support removal
-### 1.	Select support removal from the list.
-### 2.	All the parts related to support removal are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### 1. Procedure for Support Removal
 
-## Procedure for UV Curing
-### 1.	Select UV curing from the list.
-### 2.	All the parts related to UV curing are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part will be selected then it will open in the blank space on the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+1. Select Support Removal from the list.
+2. All the parts related to support removal are shown on the screen.
+3. Select the parts in sequence in which they are shown.
+4. When the first part is selected, it will open in the blank space on the left side of the screen.
+5. If the user follows an incorrect sequence, a pop-up will appear on the screen showing the name of the part to be selected.
 
-## Procedure for heat treatment
-### 1.	Select heat treatment from the list.
-### 2.	All the parts related to heat treatment are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### 2. Procedure for UV Curing
 
-## OUTPUT :
+1. Select UV Curing from the list.
+2. All the parts related to UV curing are shown on the screen.
+3. Select the parts in sequence in which they are shown.
+4. When the first part is selected, it will open in the blank space on the left side of the screen.
+5. If the user follows an incorrect sequence, a pop-up will appear on the screen showing the name of the part to be selected.
 
-## Support Removal Process
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/772fb2a3-62b2-4654-8777-d06c89da300e)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/54ddd8f1-cf4e-4812-9573-129f16839b59)
+### 3. Procedure for Heat Treatment
 
-## UV Curing of 3D printed part
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/b8aaa899-f319-4192-9dd7-126717137bfd)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/5fa69c3d-4e61-4226-b2ad-b0765c0cd498)
+1. Select Heat Treatment from the list.
+2. All the parts related to heat treatment are shown on the screen.
+3. Select the parts in sequence in which they are shown.
+4. When the first part is selected, it will open in the blank space on the left side of the screen.
+5. If the user follows an incorrect sequence, a pop-up will appear on the screen showing the name of the part to be selected.
 
-## Heat Treatment of 3D printed part
-![123_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/22c2fbe1-2159-46bf-b6aa-d7704484aa8a)
-![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
+## OUTPUT:
 
-## Output:
+### Support Removal Process
 
-### Name:
-### Register Number:
+![Support Removal Steps 1 and 2](01_support_removal_steps_1_2.png)
 
-## Result: 
-### Thus the simulation on the Postprocessing in additive manufacturing is completed.
+![Support Removal Steps 3 to 6](02_support_removal_steps_3_6.png)
+
+### UV Curing of 3D Printed Part
+
+![UV Curing Steps 1 to 3](03_uv_curing_steps_1_3.png)
+
+![UV Curing Steps 4 to 6](04_uv_curing_steps_4_6.png)
+
+### Heat Treatment of 3D Printed Part
+
+![Heat Treatment Steps 1 to 3](05_heat_treatment_steps_1_3.png)
+
+![Heat Treatment Steps 4 to 6](06_heat_treatment_steps_4_6.png)
+
+## NAME:Ashwin Kumaran P
+
+## REGISTER NUMBER:26004251
+
+## RESULT:
+
+Thus the simulation on the Postprocessing in Additive Manufacturing is completed.
