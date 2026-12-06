@@ -40,28 +40,66 @@ To simulate the post processing of 3D printed parts via Support Removal, UV Curi
 
 ## OUTPUT:
 
-### Support Removal Process
+### 1. Support Removal Process
 
 ![Support Removal Steps 1 and 2](01_support_removal_steps_1_2.png)
 
+**Explanation:**
+
+- Step 1: The 3D printed part is shown with its supporting structures.
+- Step 2: A container filled with chemical solution is prepared for the support removal process.
+
 ![Support Removal Steps 3 to 6](02_support_removal_steps_3_6.png)
 
-### UV Curing of 3D Printed Part
+**Explanation:**
+
+- Step 3: The printed part with supports is placed inside the chemical solution.
+- Step 4: The supporting structures are removed from the main part.
+- Steps 5 & 6: The final product is obtained after removing the supports.
+
+### 2. UV Curing of 3D Printed Part
 
 ![UV Curing Steps 1 to 3](03_uv_curing_steps_1_3.png)
 
+**Explanation:**
+
+- Step 1: The 3D printed part before UV curing is shown.
+- Step 2: The UV curing machine is prepared for the curing process.
+- Step 3: The printed part is inserted into the UV curing machine.
+
 ![UV Curing Steps 4 to 6](04_uv_curing_steps_4_6.png)
 
-### Heat Treatment of 3D Printed Part
+**Explanation:**
+
+- Step 4: The part is exposed to UV light to complete the curing process.
+- Steps 5 & 6: The cured final product is removed from the UV curing machine.
+
+### 3. Heat Treatment of 3D Printed Part
 
 ![Heat Treatment Steps 1 to 3](05_heat_treatment_steps_1_3.png)
 
+**Explanation:**
+
+- Step 1: The 3D printed part before heat treatment is shown.
+- Step 2: The heat treatment oven is prepared.
+- Step 3: The printed part is placed inside the heat treatment oven.
+
 ![Heat Treatment Steps 4 to 6](06_heat_treatment_steps_4_6.png)
 
-## NAME:Ashwin Kumaran P
+**Explanation:**
 
-## REGISTER NUMBER:26004251
+- Step 4: The part undergoes heat treatment inside the oven.
+- Steps 5 & 6: The final product is removed after completing the heat treatment process.
+
+## OUTPUT:
+
+### Name:
+Ashwin Kumaran P
+
+### Register Number:
+26004251
 
 ## RESULT:
 
 Thus the simulation on the Postprocessing in Additive Manufacturing is completed.
+
